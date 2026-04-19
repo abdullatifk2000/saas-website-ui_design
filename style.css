@@ -324,3 +324,149 @@ section{
     color: #fff;
     margin-right: 20px;
 }
+.billing-parchase{
+    height: auto;
+    padding: 64px 119px 80px 130px;
+}
+.billing-column{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.billing-title{
+    max-width: 500px;
+    font-size: 50px;
+    font-weight: bold;
+    text-align: center;
+    line-height: 73px;
+}
+.billing-text{
+    font-size: 18px;
+    font-weight: 450;
+    color: #A6A6A6;
+    margin: 40px 0;
+}
+.billing-btn{
+    width: 340px;
+    height: 70px;
+    padding: 0 10px;
+    background: #ffffff;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.billing-btn a{
+    display: inline-flex;
+    width: 160px;
+    height: 56px;
+    font-size: 18px;
+    margin-right: 5px;
+    background: #54BD95;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+}
+.billing-btn a:nth-child(1){
+    background: transparent;
+    color: #191A15;
+}
+.billing-card{
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin-top: 67px;
+    align-items: center;
+}
+.total-card{
+    width: 374px;
+    height: 644px;
+    background: #FFFFFF;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+}
+.card-title{
+    font-size: 30px;
+    color: #191A15;
+}
+.card-text{
+    max-width: 260px;
+    font-size: 18px;
+    color: #A6A6A6;
+    text-align: center;
+    font-weight: 400;
+    line-height: 27px;
+    margin: 10px 0 15px;
+}
+.price{
+    font-size: 50px;
+    font-weight: 600;
+    color: #191A15;
+}
+.discount-text{
+    width: 130px;
+    height: 40px;
+    background: #85DAB9;
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 500;
+    margin-top: 16px;
+}
+.benefit-list{
+    background: #fff;
+    margin-top: 30px;
+    border-radius: 15px;
+    padding: 26px 31px 25px 37px;
+}
+.text-lists li{
+    font-size: 18px;
+    color: #191A15;
+    margin:0 0 22px;
+}
+.text-lists li i{
+    padding: 5px;
+    border-radius: 50%;
+    background: #54BD95;
+    color: #fff;
+    margin-right: 10px;
+}
+.card-btn{
+    width: 260px;
+    height: 64px;
+    background: #fff;
+    border-radius: 10px;
+    color: #54BD95;
+    font-size: 18px;
+    border: none;
+    margin-top: 5px;
+    box-shadow: 0 0 30px rgba(0,0,0,0.1);
+    cursor: pointer;
+}
+.total-card.pro-card .benefit-list{
+    margin-top: 20px;
+}
+.total-card.pro-card{
+    background: #54BD95;
+    height: auto;
+}
+.total-card.pro-card .card-title,.total-card.pro-card .card-text, .total-card.pro-card .price{
+    color: #fff;
+}
+.total-card.pro-card .card-btn{
+    background: #54BD95;
+    color: #FFFFFF;
+}
+.total-card.business-card{
+    background: #edecec;
+}
